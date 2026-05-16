@@ -205,7 +205,7 @@ function plannerReducer(state: PlannerState, action: PlannerAction): PlannerStat
         notifications: refreshNotificationStatuses(state.notifications)
       };
     default:
-      return state;
+      return state; 
   }
 }
 
